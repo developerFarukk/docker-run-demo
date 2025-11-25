@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\MyProject\\Docker\\docker-with-typescript-backend\\logs\\winston\\errors\\.e04e7390c05d45437a826142c376ee3d166964ae-audit.json",
+    "files": [
+        {
+            "date": 1764064075731,
+            "name": "D:\\MyProject\\Docker\\docker-with-typescript-backend\\logs\\winston\\errors\\docker-2025-11-25-15-error.log",
+            "hash": "543db01a50688b94754e94cb8128346dee2a6e58038235f6db5fa033729ef5a8"
+        }
+    ],
+    "hashType": "sha256"
+}
